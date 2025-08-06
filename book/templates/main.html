@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for post in context %}
+        <h6>{{post.title}}</h6>
+        <h6>{{post.author}}</h6>
+        <h6>{{post.pages}}</h6>
+        <h6>{{post.available}}</h6>
+        <h6>{{post.data}}</h6>
+        <img src="/media/{{ post.image }}" alt="" >
+    {% endfor %}
+</body>
+</html>
